@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: jarvis-d35eeb90
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: HUELLA_PC
+        value: 65e7b9647d7e44c4d94e4264fd600b0a03b4d324b0b8387a62d31c363532ace7
