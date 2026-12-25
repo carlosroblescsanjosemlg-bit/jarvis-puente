@@ -1,6 +1,6 @@
 // Guarda la web en el iPhone para que se abra aunque el puente esté dormido, y enseña los avisos.
-const NOMBRE = "jarvis-5507ea421c29";
-const ARCHIVOS = ["/","/assets/index-zyKaqUjy.js","/assets/index-BDwrxgQM.css","/assets/saira-latin-wdth-normal-X2eA-qfZ.woff2","/icono-180.png","/icono-192.png","/icono-512.png","/manifest.webmanifest"];
+const NOMBRE = "jarvis-cb3d79594e32";
+const ARCHIVOS = ["/","/assets/index-CREym2gT.js","/assets/index-CH8yPw3n.css","/assets/saira-latin-wdth-normal-X2eA-qfZ.woff2","/grabadora.js","/icono-180.png","/icono-192.png","/icono-512.png","/manifest.webmanifest"];
 
 addEventListener("install", (e) => e.waitUntil(caches.open(NOMBRE).then((c) => c.addAll(ARCHIVOS)).then(() => skipWaiting())));
 addEventListener("activate", (e) => e.waitUntil((async () => {
